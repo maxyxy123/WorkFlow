@@ -1,20 +1,7 @@
 {
-  "name": "WorkFlow",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "^11.10.0",
-      "onFail": "download"
-    }
-  },
-  "type": "module"
+  "name": "workflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-tenant Project Management SaaS",
+  "packageManager": "pnpm@11.10.0"
 }
