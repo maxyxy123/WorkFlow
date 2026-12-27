@@ -9,4 +9,8 @@ export class AppController {
   getHello(): string {
     return this.appService.getHello();
   }
+  // @Get('test-400')
+  // testBadRequest() {
+  //     throw new Error('Database connection failed');
+  // }
 }
